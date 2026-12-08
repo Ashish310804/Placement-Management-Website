@@ -38,6 +38,6 @@ const otpSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-otpSchema.index({ email: 1, purpose: 1 }, { unique: true });
+otpSchema.index({ email: 1, purpose: 1, role: 1 }, { unique: true });
 
 export default mongoose.model('Otp', otpSchema);
