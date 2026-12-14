@@ -1,5 +1,4 @@
 import mongoose from 'mongoose';
-
 const companyAccountSchema = new mongoose.Schema(
   {
     companyName: {
@@ -26,5 +25,4 @@ const companyAccountSchema = new mongoose.Schema(
   },
   { timestamps: true }
 );
-
 export default mongoose.model('CompanyAccount', companyAccountSchema);
