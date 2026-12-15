@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+
 const companyAccountSchema = new mongoose.Schema(
   {
     companyName: {
