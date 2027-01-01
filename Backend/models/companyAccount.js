@@ -6,6 +6,7 @@ const companyAccountSchema = new mongoose.Schema(
       required: true,
       trim: true,
     },
+    
     email: {
       type: String,
       required: true,
